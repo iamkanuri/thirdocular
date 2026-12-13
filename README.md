@@ -24,8 +24,9 @@ build and covers the maintained pages, including every note.
 
 ## Content
 
-- index.html: first-person introduction, Truvli in development, work, four
-  existing projects, notes and contact.
+- index.html: first-person introduction, Truvli in development, work, two
+  retired projects, notes and contact. Pocket Giggles and SeshuLegacy moved to
+  labs/ on 13 December 2026 at the owner's request; both stay public there.
 - accuracy/: Truvli, an accuracy pen test in development. Label proposed
   capabilities as planned until implemented and validated. No sample section
   appears before the demonstration is reviewed and approved.
