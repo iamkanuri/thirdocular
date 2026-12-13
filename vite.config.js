@@ -24,6 +24,7 @@ export default defineConfig({
     rollupOptions: {
       input: {
         accuracy: resolve(import.meta.dirname, 'accuracy/index.html'),
+        accuracySample: resolve(import.meta.dirname, 'accuracy/sample/index.html'),
         lessons: resolve(import.meta.dirname, 'lessons/index.html'),
         retired: resolve(import.meta.dirname, 'retired/index.html'),
         about: resolve(import.meta.dirname, 'about/index.html'),

@@ -31,6 +31,9 @@ build and covers the maintained pages, including every note.
 - accuracy/: Truvli, an accuracy pen test in development. Label proposed
   capabilities as planned until implemented and validated. No sample section
   appears before the demonstration is reviewed and approved.
+- accuracy/sample/: a fictional sample spot check report (Stillfern Trail Supply is not a
+  real store), copied from the owner's v3 sample. noindex, not in the sitemap. Linked
+  only from the spot check offer.
 - lessons/, retired/ and about/: the common lessons, project index and short
   first-person introduction. All historical URLs remain in place.
 - notes/: three 300-500 word historical notes plus an index. Dates distinguish the
