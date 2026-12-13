@@ -53,7 +53,9 @@ public copy, company “we”, numbered products, invented process or unsupporte
 claims. No child details, archive locations, employer names or private-access links.
 Only describe the employer as “a large regulated utility”. The owner's 3 November
 request authorizes the Truvli product-page preview and pilot-conversation CTA.
-Do not add pricing, purchase flows or unsupported availability claims.
+On 13 December 2026 the owner approved one priced offer on /accuracy/: the $250 Truvli
+spot check, paid by a Stripe payment link (see truvli/). No other pricing, purchase flows
+or unsupported availability claims. The build fails while the payment link placeholder remains.
 
 ## Release gate
 
