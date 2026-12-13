@@ -25,8 +25,9 @@ build and covers the maintained pages, including every note.
 ## Content
 
 - index.html: first-person introduction, Truvli in development, work, two
-  retired projects, notes and contact. Pocket Giggles and SeshuLegacy moved to
-  labs/ on 13 December 2026 at the owner's request; both stay public there.
+  retired projects, notes and contact. On 13 December 2026 the owner removed Pocket Giggles from
+  the site and moved SeshuLegacy to labs/. The site focuses on Truvli and the work
+  that led to it.
 - accuracy/: Truvli, an accuracy pen test in development. Label proposed
   capabilities as planned until implemented and validated. No sample section
   appears before the demonstration is reviewed and approved.
@@ -41,7 +42,6 @@ build and covers the maintained pages, including every note.
   retirement notice with no archive details or access link.
 - /ars and /consulting still resolve as legacy addresses and remain unlinked.
   Consulting does not offer services. Existing research artifacts are historical.
-- public/pocketgiggles/dragon.mp4 stays byte-for-byte unchanged until Part B replaces it.
 - public/og.png: 1200x630 card, with editable source in scripts/og.html and public/og.svg.
 
 ## Design and editing
