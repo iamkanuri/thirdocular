@@ -55,8 +55,9 @@ claims. No child details, archive locations, employer names or private-access li
 Only describe the employer as “a large regulated utility”. The owner's 3 November
 request authorizes the Truvli product-page preview and pilot-conversation CTA.
 On 13 December 2026 the owner approved one priced offer on /accuracy/: the $250 Truvli
-spot check, paid by a Stripe payment link (see truvli/). No other pricing, purchase flows
-or unsupported availability claims. The build fails while the payment link placeholder remains.
+spot check for online stores' AI support bots (see truvli/). Scope is agreed before a
+payment link is sent by email; the page has no checkout. No other pricing, purchase
+flows or unsupported availability claims.
 
 ## Release gate
 

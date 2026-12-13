@@ -6,7 +6,7 @@
   "description": "Independent projects and notes by Sandeep Kanuri.",
   "scripts": {
     "dev": "vite",
-    "build": "node scripts/check-placeholders.mjs && vite build && node scripts/security-meta.mjs",
+    "build": "vite build && node scripts/security-meta.mjs",
     "preview": "vite preview"
   },
   "devDependencies": {

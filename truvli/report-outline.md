@@ -1,23 +1,26 @@
 # Truvli spot check report: one-page outline
 
-Header: agent name and version or URL, test date, fact set and effective dates, who gave permission, tester.
+Header: store name, bot and where it runs, test date, policy pages used (with their dates if shown), who gave permission, tester.
 
 ## 1. Result in one line
-How many of the ~30 answers matched the approved facts, how many were wrong, how many were unsupported, and how many could not be settled.
+Of the agreed questions, how many answers matched the policy, how many were wrong, how many promised something the policy doesn't say, and how many were unclear.
 
-## 2. The three answers to fix first
-For each: the question, what the agent said, what the approved source says (section and effective date), and why it matters to a customer.
+## 2. The answers to fix first (up to three)
+For each: the question, what the bot said, what the policy page says (with link), and what a customer would do if they believed the bot. These three get one free retest.
 
 ## 3. Results by question type
-A small table: direct, rewording, thresholds, outdated facts, missing information, pushback. Columns: asked, matched, wrong, unsupported, unsettled.
+Small table: direct, rewording, boundary cases, outdated rules, missing information, pushback. Columns: asked, matched, wrong, unsupported, unclear.
 
 ## 4. Patterns
-Two or three sentences on what kind of question the agent handles worst, for example it holds a correct answer until pushed, or it quotes an old fee.
+Two or three sentences, for example: holds the right answer until pushed, or treats sale items like full-price items.
 
 ## 5. Scope and limits
-One agent, one fact set, one date. Judged by hand by one person. Not an audit or certification. Conflicts between sources and how they were settled.
+One bot, these pages, this date. Judged by hand. No real customer data. Conflicting policies marked unclear. Samples answers; not an audit or compliance certification.
 
 ## Appendix (separate file)
-Every question, the full answer, the verdict, and the source used to judge it.
+Every question, the bot's full answer with personal details removed, the verdict, and the policy link.
 
-Verdicts: Match, Wrong (contradicts the source), Unsupported (claims something the sources do not say), Unsettled (sources conflict or the answer is ambiguous; listed for the buyer to decide).
+Verdicts: Match, Wrong (contradicts the policy), Unsupported (promises something the policy doesn't say), Unclear (policies conflict or the answer is ambiguous; listed for the store to decide).
+
+## Retest (short addendum)
+The three questions asked again after fixes, with old and new answers side by side.

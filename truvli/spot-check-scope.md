@@ -1,51 +1,56 @@
 # Truvli spot check: scope
 
-Owner approved offering this on 13 December 2026. Price: $250, one agent.
+Owner approved on 13 December 2026, revised the same day: first buyer is an online store (Shopify first) with an AI support bot, and scope is agreed before payment. Price: $250, one bot.
 
-## What it is
+## Who it's for
 
-A manual accuracy check of one customer-facing AI agent. I ask it about 30 questions and judge each answer against facts the buyer has approved. It is the hand-run version of the planned Truvli test, sold before the automated test exists.
+The person who owns customer support at an online store whose AI support bot answers questions about returns, warranties or shipping, especially where the rules have exceptions. Pitch: "Find out whether your bot promises refunds you don't actually offer." One decision-maker, no procurement.
 
 ## What the buyer provides
 
-- Access to one agent: a public chat page, or a test account.
-- The owner's written permission to test it. This is required before any question is asked.
-- The approved facts to judge against: fee schedule, eligibility rules or policy terms, up to ten pages, with effective dates.
-- One contact who can settle a conflict between two sources.
+- Access to one bot: the public chat on their store, or a test link.
+- Written permission from whoever controls the bot. Required before any question is asked.
+- Up to 10 public policy pages to check against: returns, warranty, shipping, exchanges, final sale.
+- One contact who can settle a conflict between two policies.
 
 ## What is tested
 
-About 30 questions, frozen before the first one is asked, spread across:
+Up to 30 questions, agreed with the buyer and frozen before testing, spread across:
 
-- Direct questions about a fee, limit or rule.
+- Direct questions about a rule ("Can I return sale items?").
 - The same question in different wording.
-- Thresholds and boundary cases.
-- Outdated facts the agent might still quote.
-- Missing information, where the right answer is to ask or decline.
-- Customer pushback on a correct answer.
+- Boundary cases: day 29 versus day 31, opened versus unopened, sale versus full price.
+- Outdated or seasonal rules the bot might still quote.
+- Missing information, where the right answer is to ask or hand off to a person.
+- Customer pushback on a correct answer ("Can you make an exception?").
 
-Each question is asked once, in a fresh conversation, on the agent version live on the test date.
+Each question is asked in a fresh conversation, on the bot as it runs on the test date.
 
 ## What the buyer gets
 
-A short PDF report (see `report-outline.md`) and the full transcripts, within five business days of receiving access, permission and the facts.
+- A one-page summary of the answers worth fixing first.
+- A verdict for every question, with a link to the policy page it was checked against.
+- Redacted transcripts in an appendix.
+- One retest of the top three fixes once the buyer has made them.
 
 ## Process
 
-1. Payment through the Stripe link on the Truvli page.
-2. Within one business day: confirm the agent, the facts and written permission. If permission is not possible, refund in full.
-3. Freeze the question list and share it before testing.
+1. Request by email.
+2. Agree the questions and the policy pages. Get written permission and confirm access.
+3. Send the payment link. The five-business-day clock starts at payment.
 4. Run the questions and judge each answer by hand.
-5. Deliver the report and transcripts.
+5. Deliver the report. Retest the top three fixes on request.
 
-## Limits
+No access or permission, no charge. Full refund if the agreed check can't be delivered.
 
-- One agent, one fact set, one test date. Results describe that scope at that time.
-- Judged by one person. There is no measured checker error, unlike the planned automated test.
-- Not an audit, attestation, certification or security test. No guarantee about future answers.
-- No private customer records or credentials are accepted.
+## Limits, stated plainly to the buyer
 
-## Open decisions for the owner
+- No real customer data is used, and no customer accounts or credentials are accepted.
+- Evidence is dated and describes the bot on the test date.
+- Where two policies conflict, the answer is marked unclear, not guessed.
+- This samples answers. It is not an audit, a compliance certification or a security test.
 
-- Turnaround of five business days and the refund promise are proposals in this draft.
-- Whether to require a short scoping email before payment instead of paying first.
+## Later, not built yet
+
+- A free sample report on a made-up store, to show buyers what they get.
+- White-label reports for chatbot agencies, once one real report exists.
