@@ -9,12 +9,12 @@ import { resolve } from 'node:path';
 // public assets at build time and warns about it — that's expected (they're
 // served verbatim from the site root), so we filter just that message to keep
 // the build log clean.
-// Maintained HTML entry points. index.html was implicit before /labs existed; naming
+// Maintained HTML entry points. index.html was implicit before other entries existed; naming
 // it here is required, because declaring rollupOptions.input REPLACES Vite's
 // default entry rather than adding to it — omitting it would silently stop
 // building the home page.
 //
-// The /labs pages are real Vite entries rather than files dropped in public/,
+// These pages are real Vite entries rather than files dropped in public/,
 // so they share the hashed CSS bundle with the home page and cannot drift from
 // the design tokens. Everything already under public/ (the ARS bundles, the
 // findings pages) is untouched and still copied verbatim.
@@ -28,8 +28,6 @@ export default defineConfig({
         retired: resolve(import.meta.dirname, 'retired/index.html'),
         about: resolve(import.meta.dirname, 'about/index.html'),
         home: resolve(import.meta.dirname, 'index.html'),
-        labs: resolve(import.meta.dirname, 'labs/index.html'),
-        lifeos: resolve(import.meta.dirname, 'labs/lifeos/index.html'),
         notes: resolve(import.meta.dirname, 'notes/index.html'),
         replay: resolve(import.meta.dirname, 'notes/same-commit-two-answers/index.html'),
         correction: resolve(import.meta.dirname, 'notes/correcting-my-error-bound/index.html'),

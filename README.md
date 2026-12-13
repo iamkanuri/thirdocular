@@ -25,9 +25,9 @@ build and covers the maintained pages, including every note.
 ## Content
 
 - index.html: first-person introduction, Truvli in development, work, two
-  retired projects, notes and contact. On 13 December 2026 the owner removed Pocket Giggles from
-  the site and moved SeshuLegacy to labs/. The site focuses on Truvli and the work
-  that led to it.
+  retired projects, notes and contact. On 13 December 2026 the owner removed Pocket Giggles,
+  SeshuLegacy, the Labs page, the LifeOS notice and the consulting notice from the
+  site. The site focuses on Truvli and the work that led to it.
 - accuracy/: Truvli, an accuracy pen test in development. Label proposed
   capabilities as planned until implemented and validated. No sample section
   appears before the demonstration is reviewed and approved.
@@ -38,10 +38,11 @@ build and covers the maintained pages, including every note.
 - retired/privi/ and retired/aislelens/: first-person project stories added at the
   owner's request on 3 November. Lead with practical lessons, then evidence and
   limitations. Keep product retirement separate from completion of backend wind-down.
-- labs/: paused and retired experiments. The former project detail URL is a minimal
-  retirement notice with no archive details or access link.
-- /ars and /consulting still resolve as legacy addresses and remain unlinked.
-  Consulting does not offer services. Existing research artifacts are historical.
+- /labs/ is a redirect stub (public/labs/index.html) that sends old links to
+  /retired/. Footer links that pointed to Labs now point to Retired.
+- The PRIVI research pages (/findings/, /findings/brief/, /ars/, the sample report
+  and /assurance-delta/) are historical and linked from /retired/ as the record that
+  led to Truvli. /consulting no longer exists.
 - public/og.png: 1200x630 card, with editable source in scripts/og.html and public/og.svg.
 
 ## Design and editing
