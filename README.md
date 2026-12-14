@@ -35,8 +35,7 @@ build and covers the maintained pages, including every note.
   real store), copied from the owner's v3 sample. noindex, not in the sitemap. Linked
   only from the spot check offer.
 - accuracy/sample/launch-check/: a fictional, simulated paired launch check (v5): one bot
-  change tested on a frozen script, with clause links and a replay of the pressure
-  conversation. noindex, not in the sitemap. Linked from the Truvli picture on /accuracy/.
+  change tested on a frozen script, with clause links. noindex, not in the sitemap. Linked from the Truvli picture on /accuracy/.
 - lessons/, retired/ and about/: the common lessons, project index and short
   first-person introduction. All historical URLs remain in place.
 - notes/: three 300-500 word historical notes plus an index. Dates distinguish the
