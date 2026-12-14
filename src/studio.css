@@ -98,3 +98,16 @@ summary{cursor:pointer}
  .diagram b{padding:10px 3px;font-size:14px}
 }
 @media print{.switch,.choices{display:none!important}.demo article[hidden]{display:block}}
+
+.film video{display:block;width:100%;height:auto;border:1px solid #345059;border-radius:16px;background:#08151b}
+.film .label{margin-bottom:18px}
+.studio .film h2{font-size:clamp(30px,3vw,42px)}
+.film details{font-size:16px}
+.film summary{padding:16px 0;color:var(--accent)}
+.film details p+p{margin-top:12px}
+.watch{gap:8px}
+.watch span{font-size:23px}
+@media(max-width:920px){
+ .film .label{margin-bottom:12px}
+ .studio .film h2{margin-bottom:12px}
+}

@@ -58,3 +58,9 @@ if (canvas) {
     ctx.stroke();
   }
 }
+
+const walkthrough = document.querySelector('.film video');
+document.querySelector('.watch')?.addEventListener('click', () => {
+  // Native controls remain available if the browser disallows playback.
+  walkthrough.play().catch(() => {});
+});
