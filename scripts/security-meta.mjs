@@ -2,7 +2,7 @@
 // with a CSP meta policy; frame-ancestors must still be set at the CDN edge.
 import {readFileSync,writeFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
-for(const file of ['dist/index.html',
+for(const file of ['dist/index.html','dist/agent-team-fit/index.html',
  'dist/notes/index.html','dist/notes/same-commit-two-answers/index.html',
  'dist/notes/correcting-my-error-bound/index.html','dist/notes/tools-that-say-what-they-change/index.html',
  'dist/retired/privi/index.html','dist/retired/aislelens/index.html',
@@ -15,4 +15,4 @@ for(const file of ['dist/index.html',
  html=html.replace('<head>','<head><meta http-equiv="Content-Security-Policy" content="'+policy+'"><meta name="referrer" content="strict-origin-when-cross-origin">');
  writeFileSync(file,html);
 }
-console.log('CSP added to all thirteen maintained pages; inline scripts use hashes.');
+console.log('CSP added to all fourteen maintained pages; inline scripts use hashes.');

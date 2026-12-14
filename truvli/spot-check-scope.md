@@ -52,5 +52,4 @@ No access or permission, no charge. Full refund if the agreed check can't be del
 
 ## Later, not built yet
 
-- A free sample report on a made-up store, to show buyers what they get.
 - White-label reports for chatbot agencies, once one real report exists.

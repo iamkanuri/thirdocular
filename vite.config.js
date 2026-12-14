@@ -23,6 +23,7 @@ export default defineConfig({
   build: {
     rollupOptions: {
       input: {
+        team: resolve(import.meta.dirname, 'agent-team-fit/index.html'),
         accuracy: resolve(import.meta.dirname, 'accuracy/index.html'),
         accuracySample: resolve(import.meta.dirname, 'accuracy/sample/index.html'),
         accuracyLaunchCheck: resolve(import.meta.dirname, 'accuracy/sample/launch-check/index.html'),
