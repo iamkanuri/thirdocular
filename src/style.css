@@ -212,3 +212,5 @@ h3{font-weight:400;font-size:23px;letter-spacing:-.025em;line-height:1.4}
 .how-steps b{display:block;font-weight:400;color:var(--text);margin-bottom:4px}
 .deliverable-list>.how-guarantee{margin-top:20px;padding:11px 14px;border-top:0;border-left:3px solid var(--pass,#8fc7a8);background:rgba(143,199,168,.07);font-size:15px;line-height:1.6;color:var(--text)}
 @media(max-width:480px){.how-steps{grid-template-columns:1fr;gap:0}.how-steps li{padding:10px 0 10px 40px;border-top:1px solid var(--line)}.how-steps li::before{top:10px}.how-steps li::after{display:none}}
+.tf-hero .text-link{max-width:none}
+@media(max-width:480px){.tf-hero .text-link{font-size:12px}}
